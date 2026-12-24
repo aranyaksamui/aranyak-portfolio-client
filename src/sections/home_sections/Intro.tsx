@@ -78,8 +78,8 @@ function Intro({ isLoading, skipAnimation, onComplete }: IntroProps) {
 
     const titleLength = lengthOf(title);
     let titleCursor: TypedProps["cursor"];
-    if (count === 0 || done) titleCursor = "blink";
-    else if (count <= titleLength) titleCursor = "solid";
+    if (count === 0) titleCursor = "blink";
+    else if (!done && count <= titleLength) titleCursor = "solid";
     let offset = titleLength;
 
     return (
