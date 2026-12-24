@@ -12,9 +12,9 @@ type IntroProps = {
 };
 
 const socials = [
-    { href: "mailto:email@gmail.com", label: "Email", Icon: AiFillMail },
-    { href: "https://www.linkedin.com/in/username/", label: "LinkedIn", Icon: AiFillLinkedin },
-    { href: "https://github.com/username", label: "GitHub", Icon: AiFillGithub },
+    { href: "mailto:aranyaksamui29@gmail.com", label: "Email", Icon: AiFillMail },
+    { href: "https://www.linkedin.com/in/aranyaksamui", label: "LinkedIn", Icon: AiFillLinkedin },
+    { href: "https://github.com/aranyaksamui", label: "GitHub", Icon: AiFillGithub },
 ];
 
 /** Zero-width wrapper, so the cursor never pushes text onto a new line. */

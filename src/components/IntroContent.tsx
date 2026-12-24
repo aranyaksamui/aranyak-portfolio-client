@@ -7,7 +7,7 @@ export const title: Segment[] = [{ text: "myself" }];
 export const paragraphs: Segment[][] = [
     [
         { text: "This is " },
-        { text: "FName LName", className: "bg-white text-black px-1 font-bold" },
+        { text: "Aranyak Samui", className: "bg-white text-black px-1 font-bold" },
         { text: " " },
         { text: "👋🏽", atomic: true },
         { text: "!" },
