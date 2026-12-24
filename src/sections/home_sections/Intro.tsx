@@ -1,4 +1,4 @@
-import { useEffect, useState } from "react";
+import { useEffect } from "react";
 import { AiFillMail, AiFillLinkedin, AiFillGithub } from "react-icons/ai";
 import ProfilePicture from "../../components/ProfilePicture";
 import { useTypewriter } from "../../hooks/UseTypewriter";
